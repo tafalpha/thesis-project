@@ -1,4 +1,4 @@
-# thesis-project
+# Modeling and Experimental Investigation of a Reversible Organic Rankine Cycle 
 Overview
 
 Humanity's dependence on fossil fuels is one of the main reasons for the deterioration of climate change. For this reason, the need to find more sustainable solutions to meet the growing energy needs becomes imperative. A proposed solution is the reversible Organic Rankine Cycle (rORC), which allows the recovery of low-grade heat from Renewable Energy Sources, helping to reduce energy consumption and environmental footprint.
